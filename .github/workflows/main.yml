@@ -1,0 +1,54 @@
+name: Daily Drug Broadcast
+
+on:
+  schedule:
+    - cron: '0 8 * * *'   # Telegram runs at 8:00 AM UTC
+    - cron: '30 8 * * *'  # WhatsApp runs at 8:30 AM UTC
+  workflow_dispatch:      # Allow manual trigger
+
+jobs:
+  run-bots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # --- TELEGRAM JOB (8:00 AM) ---
+      - name: Set up Python
+        if: github.event.schedule == '0 8 * * *' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+        
+      - name: Install Python dependencies
+        if: github.event.schedule == '0 8 * * *' || github.event_name == 'workflow_dispatch'
+        run: pip install requests
+
+      - name: Run Telegram Script
+        if: github.event.schedule == '0 8 * * *' || github.event_name == 'workflow_dispatch'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/tg_script.py
+
+      # --- WHATSAPP JOB (8:30 AM) ---
+      - name: Set up Node.js
+        if: github.event.schedule == '30 8 * * *' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-node@v4
+        with: { node-version: '20' }
+
+      - name: Install Node dependencies
+        if: github.event.schedule == '30 8 * * *' || github.event_name == 'workflow_dispatch'
+        run: npm ci
+
+      - name: Run WhatsApp Script
+        if: github.event.schedule == '30 8 * * *' || github.event_name == 'workflow_dispatch'
+        run: node wa_script.js
+
+      # --- COMMIT UPDATED STATES ---
+      - name: Commit and Push Changes
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add queue.json tg_state.json
+          git commit -m "Update queue and state [skip ci]" || exit 0
+          git push
