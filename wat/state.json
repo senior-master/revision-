@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB09A6ED807F58DF8910E"
+        "id": "3EB017B5D6D63EF809B41B"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "RLoKPQUJ4WY9Nz+J5R2t9sVIIwlgYg4n33p0CRRk8b8="
+          "messageSecret": "E6PbyDIyFw90NBxClBLn5KoYbJbQ2IsA5LpDBnT3QoE="
         },
         "pollCreationMessageV3": {
-          "name": "*What type of assessment is conducted during the teaching process to check ongoing understanding?*",
+          "name": "*What is the recommended sequence for breaking down and translating a complex medical term?*",
           "options": [
             {
-              "optionName": "🤑 Licensing examination"
+              "optionName": "🙃 Always translate the root word before looking at any attachments"
             },
             {
-              "optionName": "🙃 Graduation clearance"
+              "optionName": "🚩 Read the word backward from the final letter to the first"
             },
             {
-              "optionName": "🙊 Formative assessment"
+              "optionName": "🙉 Start at the suffix, move to the prefix, then look at the root"
             },
             {
-              "optionName": "💝 Summative assessment"
+              "optionName": "🤛 Guess the meaning based entirely on the length of the word"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1796798248",
+      "messageTimestamp": "1796885907",
       "status": "PENDING",
-      "participant": "2348147371302:32@s.whatsapp.net"
+      "participant": "2349014217821:6@s.whatsapp.net"
     },
-    "answerText": "Formative assessment",
-    "explanation": "Formative assessments monitor student progress and guide instruction during the learning process. [learn more](GST321_U8_T2#GST321_U8_T2_h7)"
+    "answerText": "Start at the suffix, move to the prefix, then look at the root",
+    "explanation": "Starting with the suffix gives the primary condition or procedure, making it easier to interpret the rest of the word. [learn more](BMP115_U2_T2#BMP115_U2_T2_h6)"
   }
 }
