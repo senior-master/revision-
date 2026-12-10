@@ -1,0 +1,38 @@
+name: Telegram Drug Bot
+
+on:
+  schedule:
+    - cron: '0 8 * * *' # Runs at 8:00 AM UTC daily
+  workflow_dispatch:    # Allows manual run from GitHub UI
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # Required to push the updated queue/state files
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run Telegram Script
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: python scripts/tg_script.py
+
+      - name: Commit and Push State
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add queue.json tg_state.json
+          git commit -m "Update queue and state from Telegram [skip ci]" || exit 0
+          git push
