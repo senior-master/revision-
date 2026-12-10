@@ -1,0 +1,40 @@
+{
+  "lastSubject": "nursing",
+  "pendingQuestion": {
+    "messageObj": {
+      "key": {
+        "remoteJid": "120363428079687847@g.us",
+        "fromMe": true,
+        "id": "3EB09A6ED807F58DF8910E"
+      },
+      "message": {
+        "messageContextInfo": {
+          "messageSecret": "RLoKPQUJ4WY9Nz+J5R2t9sVIIwlgYg4n33p0CRRk8b8="
+        },
+        "pollCreationMessageV3": {
+          "name": "*What type of assessment is conducted during the teaching process to check ongoing understanding?*",
+          "options": [
+            {
+              "optionName": "🤑 Licensing examination"
+            },
+            {
+              "optionName": "🙃 Graduation clearance"
+            },
+            {
+              "optionName": "🙊 Formative assessment"
+            },
+            {
+              "optionName": "💝 Summative assessment"
+            }
+          ],
+          "selectableOptionsCount": 1
+        }
+      },
+      "messageTimestamp": "1796798248",
+      "status": "PENDING",
+      "participant": "2348147371302:32@s.whatsapp.net"
+    },
+    "answerText": "Formative assessment",
+    "explanation": "Formative assessments monitor student progress and guide instruction during the learning process. [learn more](GST321_U8_T2#GST321_U8_T2_h7)"
+  }
+}
