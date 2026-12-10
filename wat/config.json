@@ -1,7 +1,7 @@
 {
   "groupJid": "120363428079687847@g.us",
   "authFolder": "auth_info",
-  "nursingPath": "/data/data/com.termux/files/home/Algocare/data/nursing/questions",
-  "midwiferyPath": "/data/data/com.termux/files/home/Algocare/data/midwifery/questions",
-  "emojiFile": "~/wa/wat/emoji.py"
+  "nursingPath": "./data/nursing/questions",
+  "midwiferyPath": "./data/midwifery/questions",
+  "emojiFile": "./wat/emoji.py"
 }

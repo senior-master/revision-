@@ -1,0 +1,34 @@
+name: CBT Quiz Bot
+
+on:
+  schedule:
+    - cron: '0 9 * * *' # Runs at 9:00 AM UTC daily
+  workflow_dispatch:    # Allows manual run from GitHub UI
+
+jobs:
+  cbt:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # Required to push the updated state.json
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run CBT Script
+        run: node main.js
+
+      - name: Commit and Push State
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add wat/state.json
+          git commit -m "Update CBT state [skip ci]" || exit 0
+          git push
