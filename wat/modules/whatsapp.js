@@ -1,5 +1,5 @@
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion } = require('@whiskeysockets/baileys');
-const NodeCache = require('@cacheable/node-cache');
+const { NodeCache } = require('@cacheable/node-cache'); // <-- Correct named import
 
 async function connect(onReady) {
     const { version } = await fetchLatestBaileysVersion();
