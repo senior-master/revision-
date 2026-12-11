@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB068027D1E648EF9F7E3"
+        "id": "3EB08C05A77F673D12E558"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "i+kJO+tpQhZ1Tdk/kPIovPLLS2ScJJ6KoeyqP+qAfE8="
+          "messageSecret": "57uLfKsin3OYz+Q1dnKardnihXq+rk2r5EIXVDD/ido="
         },
         "pollCreationMessageV3": {
-          "name": "*Which substance is a well-known example of an intestinal adsorbent?*",
+          "name": "*Which of the senses is believed to stay active the longest in an unconscious patient?*",
           "options": [
             {
-              "optionName": "🕋 Paracetamol"
+              "optionName": "🙈 Smell"
             },
             {
-              "optionName": "🧨 Salbutamol"
+              "optionName": "️ Sight"
             },
             {
-              "optionName": "🥥 Kaolin"
+              "optionName": "🥇 Hearing"
             },
             {
-              "optionName": "👀 Furosemide"
+              "optionName": "🙉 Taste"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1796987961",
+      "messageTimestamp": "1797021825",
       "status": "PENDING",
       "participant": "2349014217821:6@s.whatsapp.net"
     },
-    "answerText": "Kaolin",
-    "explanation": "Kaolin, often combined with pectin, is a classic adsorbent used to bind toxins and excess fluid in the gastrointestinal tract. [learn more](GNS223_U3_T3#GNS223_U3_T3_h4)"
+    "answerText": "Hearing",
+    "explanation": "The brain's hearing pathways often keep working during unconsciousness, which is why talking gently to the patient matters. [learn more](BMP120_U5_T1#BMP120_U5_T1_h8)"
   }
 }
