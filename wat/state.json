@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB017B5D6D63EF809B41B"
+        "id": "3EB03C9A7B9718EDC27919"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "E6PbyDIyFw90NBxClBLn5KoYbJbQ2IsA5LpDBnT3QoE="
+          "messageSecret": "Yek4J8VKu+i45x3x3QRnKOtkcfoSqNuwVukXK0s5z9c="
         },
         "pollCreationMessageV3": {
-          "name": "*What is the recommended sequence for breaking down and translating a complex medical term?*",
+          "name": "*What is the main goal of community health nursing interventions regarding gishiri cuts?*",
           "options": [
             {
-              "optionName": "🙃 Always translate the root word before looking at any attachments"
+              "optionName": "❣ To ban all traditional medicines in Nigerian markets"
             },
             {
-              "optionName": "🚩 Read the word backward from the final letter to the first"
+              "optionName": "🤭 To replace local languages with English in health clinics"
             },
             {
-              "optionName": "🙉 Start at the suffix, move to the prefix, then look at the root"
+              "optionName": "🥺 To arrest all traditional birth attendants in the region"
             },
             {
-              "optionName": "🤛 Guess the meaning based entirely on the length of the word"
+              "optionName": "🎆 To educate the public and promote safe maternal healthcare access"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1796885907",
+      "messageTimestamp": "1796979589",
       "status": "PENDING",
       "participant": "2349014217821:6@s.whatsapp.net"
     },
-    "answerText": "Start at the suffix, move to the prefix, then look at the root",
-    "explanation": "Starting with the suffix gives the primary condition or procedure, making it easier to interpret the rest of the word. [learn more](BMP115_U2_T2#BMP115_U2_T2_h6)"
+    "answerText": "To educate the public and promote safe maternal healthcare access",
+    "explanation": "Prevention focuses on education, addressing root causes, and linking rural women to safe orthodox medical care. [learn more](GNS312_U1_T16#GNS312_U1_T16_h7)"
   }
 }
