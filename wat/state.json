@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB03C9A7B9718EDC27919"
+        "id": "3EB072B5E78D73265ABEC9"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "Yek4J8VKu+i45x3x3QRnKOtkcfoSqNuwVukXK0s5z9c="
+          "messageSecret": "klT08PVrPsNOhKRhCg1zIYa8y393HtKhIKXQSXXUzd4="
         },
         "pollCreationMessageV3": {
-          "name": "*What is the main goal of community health nursing interventions regarding gishiri cuts?*",
+          "name": "*What should you tell a patient to do if a whistling sound is heard while breathing in through a spacer?*",
           "options": [
             {
-              "optionName": "❣ To ban all traditional medicines in Nigerian markets"
+              "optionName": "💗 Slow down and breathe in less forcefully"
             },
             {
-              "optionName": "🤭 To replace local languages with English in health clinics"
+              "optionName": "🎖 Stop the treatment immediately and call for emergency help"
             },
             {
-              "optionName": "🥺 To arrest all traditional birth attendants in the region"
+              "optionName": "🙃 Inhale much faster and harder to clear the blockage"
             },
             {
-              "optionName": "🎆 To educate the public and promote safe maternal healthcare access"
+              "optionName": "🖕 Shake the inhaler harder while still holding it in the mouth"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1796979589",
+      "messageTimestamp": "1796979719",
       "status": "PENDING",
       "participant": "2349014217821:6@s.whatsapp.net"
     },
-    "answerText": "To educate the public and promote safe maternal healthcare access",
-    "explanation": "Prevention focuses on education, addressing root causes, and linking rural women to safe orthodox medical care. [learn more](GNS312_U1_T16#GNS312_U1_T16_h7)"
+    "answerText": "Slow down and breathe in less forcefully",
+    "explanation": "A whistle indicates that the breathing rate is too fast, meaning the medicine might hit the back of the throat instead of entering the lungs. [learn more](BMP125_U1_T10#BMP125_U1_T10_h5)"
   }
 }
