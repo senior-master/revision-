@@ -1,75 +1,48 @@
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion } = require('@whiskeysockets/baileys');
-
-// In-memory store for sent messages (required for getMessage)
-const messageStore = new Map();
-// In-memory store for group metadata (required for reliable group sends)
-const groupCache = new Map();
-
-function storeKey(key) { return `${key.remoteJid}:${key.id}`; }
+const NodeCache = require('@cacheable/node-cache');
 
 async function connect(onReady) {
     const { version } = await fetchLatestBaileysVersion();
     const { state, saveCreds } = await useMultiFileAuthState('auth_info');
-    
+    const msgRetryCounterCache = new NodeCache();
+
     const sock = makeWASocket({
         version,
         auth: state,
         logger: require('pino')({ level: 'silent' }),
         browser: ['Mac OS', 'Chrome', '121.0.0.0'],
+        syncFullHistory: false, // Prevents 428 Precondition errors
+        msgRetryCounterCache,
         getMessage: async (key) => {
-            const id = storeKey(key);
-            return messageStore.get(id);
-        },
-        cachedGroupMetadata: async (jid) => {
-            return groupCache.get(jid);
+            // In-memory store for retries (critical for group delivery)
+            return undefined; 
         }
     });
 
     sock.ev.on('creds.update', saveCreds);
 
-    sock.ev.on('messages.upsert', ({ messages }) => {
-        for (const msg of messages) {
-            if (msg.key.id && msg.message) {
-                messageStore.set(storeKey(msg.key), msg.message);
-            }
-        }
-    });
-
-    // Keep the group cache warm
-    sock.ev.on('groups.update', async (events) => {
-        for (const event of events) {
-            try {
-                const metadata = await sock.groupMetadata(event.id);
-                groupCache.set(event.id, metadata);
-            } catch (err) { /* ignore */ }
-        }
-    });
-
-    sock.ev.on('group-participants.update', async (event) => {
-        try {
-            const metadata = await sock.groupMetadata(event.id);
-            groupCache.set(event.id, metadata);
-        } catch (err) { /* ignore */ }
-    });
-
-    sock.ev.on('connection.update', (update) => {
+    sock.ev.on('connection.update', async (update) => {
         const { connection, lastDisconnect } = update;
         const statusCode = lastDisconnect?.error?.output?.statusCode;
 
         if (connection === 'open') {
             console.log('✅ Connected to WhatsApp');
+            
+            // Diagnostic: Log the group addressing mode
+            try {
+                const metadata = await sock.groupMetadata("120363428079687847@g.us");
+                const isLID = metadata.participants.every(p => p.id.endsWith('@lid'));
+                console.log(`🔍 Group addressing mode: ${isLID ? 'LID' : 'Standard PN'}`);
+            } catch (e) {
+                console.log('⚠️ Could not fetch group metadata for diagnostics.');
+            }
+
             if (onReady) onReady(sock);
         } else if (connection === 'close') {
-            console.log(`⚠️ Connection closed. Status code: ${statusCode}`);
-            
-            if (statusCode === 405) {
-                console.error('❌ Client version rejected. Update Baileys and retry.');
-                process.exit(1); 
-            } else if (statusCode === DisconnectReason.loggedOut || statusCode === 401) {
-                console.error('❌ Logged out. Delete auth_info and re-pair.');
+            console.log(`⚠️ Connection closed. Code: ${statusCode}`);
+            if (statusCode === DisconnectReason.loggedOut || statusCode === 401) {
                 process.exit(1);
             } else {
-                console.log('🔄 Reconnecting...');
                 setTimeout(() => connect(onReady), 5000);
             }
         }

@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@cacheable/node-cache": "^3.1.1",
     "@google/genai": "^2.15.0",
     "@whiskeysockets/baileys": "^7.0.0-rc13",
     "jimp": "^1.6.1",
