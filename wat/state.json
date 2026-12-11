@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB072B5E78D73265ABEC9"
+        "id": "3EB068027D1E648EF9F7E3"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "klT08PVrPsNOhKRhCg1zIYa8y393HtKhIKXQSXXUzd4="
+          "messageSecret": "i+kJO+tpQhZ1Tdk/kPIovPLLS2ScJJ6KoeyqP+qAfE8="
         },
         "pollCreationMessageV3": {
-          "name": "*What should you tell a patient to do if a whistling sound is heard while breathing in through a spacer?*",
+          "name": "*Which substance is a well-known example of an intestinal adsorbent?*",
           "options": [
             {
-              "optionName": "💗 Slow down and breathe in less forcefully"
+              "optionName": "🕋 Paracetamol"
             },
             {
-              "optionName": "🎖 Stop the treatment immediately and call for emergency help"
+              "optionName": "🧨 Salbutamol"
             },
             {
-              "optionName": "🙃 Inhale much faster and harder to clear the blockage"
+              "optionName": "🥥 Kaolin"
             },
             {
-              "optionName": "🖕 Shake the inhaler harder while still holding it in the mouth"
+              "optionName": "👀 Furosemide"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1796979719",
+      "messageTimestamp": "1796987961",
       "status": "PENDING",
       "participant": "2349014217821:6@s.whatsapp.net"
     },
-    "answerText": "Slow down and breathe in less forcefully",
-    "explanation": "A whistle indicates that the breathing rate is too fast, meaning the medicine might hit the back of the throat instead of entering the lungs. [learn more](BMP125_U1_T10#BMP125_U1_T10_h5)"
+    "answerText": "Kaolin",
+    "explanation": "Kaolin, often combined with pectin, is a classic adsorbent used to bind toxins and excess fluid in the gastrointestinal tract. [learn more](GNS223_U3_T3#GNS223_U3_T3_h4)"
   }
 }
