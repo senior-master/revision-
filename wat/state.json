@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB08C05A77F673D12E558"
+        "id": "3EB0909FE260209785A6ED"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "57uLfKsin3OYz+Q1dnKardnihXq+rk2r5EIXVDD/ido="
+          "messageSecret": "ImX5iYOemoxWK/Ga2jZRE27q+yhglHPNjooJCU4hemw="
         },
         "pollCreationMessageV3": {
-          "name": "*Which of the senses is believed to stay active the longest in an unconscious patient?*",
+          "name": "*What is the primary advantage of utilizing a dimensional approach in clinical practice?*",
           "options": [
             {
-              "optionName": "🙈 Smell"
+              "optionName": "🤐 It provides a strict yes-or-no answer for insurance companies"
             },
             {
-              "optionName": "️ Sight"
+              "optionName": "🤣 It guarantees complete recovery within forty-eight hours"
             },
             {
-              "optionName": "🥇 Hearing"
+              "optionName": "☄ It captures symptoms along a continuum of severity"
             },
             {
-              "optionName": "🙉 Taste"
+              "optionName": "🥰 It eliminates the need for any psychiatric nursing assessment"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797021825",
+      "messageTimestamp": "1797022500",
       "status": "PENDING",
-      "participant": "2349014217821:6@s.whatsapp.net"
+      "participant": "2349014217821:7@s.whatsapp.net"
     },
-    "answerText": "Hearing",
-    "explanation": "The brain's hearing pathways often keep working during unconsciousness, which is why talking gently to the patient matters. [learn more](BMP120_U5_T1#BMP120_U5_T1_h8)"
+    "answerText": "It captures symptoms along a continuum of severity",
+    "explanation": "Dimensional models acknowledge that symptoms vary by degree, capturing mild or overlapping issues missed by rigid categories. [learn more](GNS314_U2_T3#GNS314_U2_T3_h4)"
   }
 }
