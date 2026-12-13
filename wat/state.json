@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB04BE97454B9FBA3AABF"
+        "id": "3EB0CB8B1C744B34E9AA74"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "gqMiqAgRzQQlSM82dJTyibqe9nb+DRPj0U4pkOyZReY="
+          "messageSecret": "exQK/o86yjboFkFYpXWZQjKwcV690G2jyCouNJCYHao="
         },
         "pollCreationMessageV3": {
-          "name": "*Which local Nigerian food group provides the most easily absorbed source of phosphorus?*",
+          "name": "*How does limited hospital infrastructure impact the selection of learning experiences?*",
           "options": [
             {
-              "optionName": "🤟 Raw cassava and unpeeled yam"
+              "optionName": "😠 It allows students to graduate without ever seeing a real patient"
             },
             {
-              "optionName": "🤯 Processed white flour pastries"
+              "optionName": "👈 It automatically improves the theoretical exam scores of all nursing students"
             },
             {
-              "optionName": "🎲 Animal proteins like fish and meat"
+              "optionName": "❣ It removes the need for any form of clinical supervision"
             },
             {
-              "optionName": "😊 Sugary carbonated beverages"
+              "optionName": "🥶 It forces educators to rely more heavily on simulation labs and case studies"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797051626",
+      "messageTimestamp": "1797138024",
       "status": "PENDING",
       "participant": "2349014217821:7@s.whatsapp.net"
     },
-    "answerText": "Animal proteins like fish and meat",
-    "explanation": "Animal sources provide phosphorus that the body can easily absorb and use without interference from plant compounds. [learn more](BMP118_U2_T7#BMP118_U2_T7_h3)"
+    "answerText": "It forces educators to rely more heavily on simulation labs and case studies",
+    "explanation": "When actual hospital resources are scarce, educators use alternatives like simulation to ensure students still meet competency requirements. [learn more](GST321_U8_T5#GST321_U8_T5_h5)"
   }
 }
