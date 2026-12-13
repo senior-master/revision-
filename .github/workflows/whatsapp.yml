@@ -1,6 +1,8 @@
 name: WhatsApp Drug Bot
+
 on:
   workflow_dispatch:
+
 jobs:
   whatsapp:
     runs-on: ubuntu-latest
@@ -8,15 +10,22 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      
       - uses: actions/setup-node@v4
-        with: { node-version: '20' }
+        with: 
+          node-version: '20'
+          
       - run: npm install
+      
       - name: Run WhatsApp Script
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: node wa_script.js
+        
       - name: Commit and Push State
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add queue.json
-          git commit -m "Update queue from WhatsApp [skip ci]" || exit 0
+          git add wat/drug_state.json
+          git commit -m "Update drug state from WhatsApp [skip ci]" || exit 0
           git push
