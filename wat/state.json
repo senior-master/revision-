@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0CB8B1C744B34E9AA74"
+        "id": "3EB076907788614DECF5A5"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "exQK/o86yjboFkFYpXWZQjKwcV690G2jyCouNJCYHao="
+          "messageSecret": "y6qDeHiyBJTLQebYU+vUm8JtrJGNbV64HJdTI41yNFI="
         },
         "pollCreationMessageV3": {
-          "name": "*How does limited hospital infrastructure impact the selection of learning experiences?*",
+          "name": "*What is the primary purpose of obtaining a baseline vital sign measurement?*",
           "options": [
             {
-              "optionName": "😠 It allows students to graduate without ever seeing a real patient"
+              "optionName": "☝ To calculate the correct dosage of routine vitamins"
             },
             {
-              "optionName": "👈 It automatically improves the theoretical exam scores of all nursing students"
+              "optionName": "💫 To determine the exact gestational age of the fetus"
             },
             {
-              "optionName": "❣ It removes the need for any form of clinical supervision"
+              "optionName": "👈 To diagnose specific infectious diseases immediately"
             },
             {
-              "optionName": "🥶 It forces educators to rely more heavily on simulation labs and case studies"
+              "optionName": "👩 To provide a reference point for comparing future readings"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797138024",
+      "messageTimestamp": "1797229536",
       "status": "PENDING",
-      "participant": "2349014217821:7@s.whatsapp.net"
+      "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "It forces educators to rely more heavily on simulation labs and case studies",
-    "explanation": "When actual hospital resources are scarce, educators use alternatives like simulation to ensure students still meet competency requirements. [learn more](GST321_U8_T5#GST321_U8_T5_h5)"
+    "answerText": "To provide a reference point for comparing future readings",
+    "explanation": "A baseline gives the midwife a normal starting measurement for that specific patient so that any dangerous changes later on can be spotted quickly. [learn more](BMP119_U2_T2#BMP119_U2_T2_h1)"
   }
 }
