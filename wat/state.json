@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB076907788614DECF5A5"
+        "id": "3EB0431C582BDCE59E4B56"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "y6qDeHiyBJTLQebYU+vUm8JtrJGNbV64HJdTI41yNFI="
+          "messageSecret": "ZONS+RJG4j5Fp4jO3liC1gigr4Z5OjfG5+yce2R2JxU="
         },
         "pollCreationMessageV3": {
-          "name": "*What is the primary purpose of obtaining a baseline vital sign measurement?*",
+          "name": "*Why are increased fluids and laxatives routinely ordered after a barium meal examination?*",
           "options": [
             {
-              "optionName": "☝ To calculate the correct dosage of routine vitamins"
+              "optionName": "🎓 To prevent the patient from experiencing nausea"
             },
             {
-              "optionName": "💫 To determine the exact gestational age of the fetus"
+              "optionName": "😍 To dilute the remaining stomach acid safely"
             },
             {
-              "optionName": "👈 To diagnose specific infectious diseases immediately"
+              "optionName": "🖕 To prevent severe constipation and barium impaction"
             },
             {
-              "optionName": "👩 To provide a reference point for comparing future readings"
+              "optionName": "💶 To speed up absorption of barium into the blood"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797229536",
+      "messageTimestamp": "1797310847",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "To provide a reference point for comparing future readings",
-    "explanation": "A baseline gives the midwife a normal starting measurement for that specific patient so that any dangerous changes later on can be spotted quickly. [learn more](BMP119_U2_T2#BMP119_U2_T2_h1)"
+    "answerText": "To prevent severe constipation and barium impaction",
+    "explanation": "Barium dries out inside the large intestine, so extra fluids and laxatives help push it out before it forms a blockage. [learn more](GNS221_U2_T14#GNS221_U2_T14_h6)"
   }
 }
