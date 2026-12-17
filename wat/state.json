@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB04741B8F8504E15EFEC"
+        "id": "3EB0C385BAB53359B2EDBF"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "EvUKfB8lHtBBg0boP/07Xa6UOYZjbSHuNpvmgtHBwic="
+          "messageSecret": "fNFtZ12ftHNBIf4IXREk0AVSCc/ZIZhqAXJrw7zhWsM="
         },
         "pollCreationMessageV3": {
-          "name": "*How does early detection of sensory impairments directly impact a student?*",
+          "name": "*A rigid, board-like stomach and pain when you press and let go are classic signs of what condition?*",
           "options": [
             {
-              "optionName": "🏆 It prevents the impairment from severely hindering academic learning"
+              "optionName": "💪 Mild viral gastroenteritis"
             },
             {
-              "optionName": "🗼 It removes the need for teachers to adjust their teaching methods"
+              "optionName": "🤩 Uncomplicated gastritis"
             },
             {
-              "optionName": "🎆 It guarantees admission into tertiary educational institutions later"
+              "optionName": "😜 Acute peritonitis"
             },
             {
-              "optionName": "💵 It completely cures genetic conditions before secondary school begins"
+              "optionName": "🥉 Simple constipation"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797397227",
+      "messageTimestamp": "1797483626",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "It prevents the impairment from severely hindering academic learning",
-    "explanation": "Catching vision or hearing problems early allows for quick interventions like glasses or seating adjustments, protecting the child's education. [learn more](BMP126_U3_T1#BMP126_U3_T1_h2)"
+    "answerText": "Acute peritonitis",
+    "explanation": "When the lining of the abdominal cavity gets inflamed from leaked gut contents, the muscles tighten up. [learn more](GNS213_U3_T14#GNS213_U3_T14_h4)"
   }
 }
