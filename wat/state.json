@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0C385BAB53359B2EDBF"
+        "id": "3EB0012A4804649F0D1928"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "fNFtZ12ftHNBIf4IXREk0AVSCc/ZIZhqAXJrw7zhWsM="
+          "messageSecret": "sQ1bmMlkT4BjTgJwYi8hfSANo7MP3aJOtfGp//twW8c="
         },
         "pollCreationMessageV3": {
-          "name": "*A rigid, board-like stomach and pain when you press and let go are classic signs of what condition?*",
+          "name": "*What is considered the cornerstone of successful adolescent reproductive health counseling?*",
           "options": [
             {
-              "optionName": "💪 Mild viral gastroenteritis"
+              "optionName": "💰 Strict moral lecturing"
             },
             {
-              "optionName": "🤩 Uncomplicated gastritis"
+              "optionName": "🤠 Immediate clinical examination"
             },
             {
-              "optionName": "😜 Acute peritonitis"
+              "optionName": "🙏 Mandatory parental consent"
             },
             {
-              "optionName": "🥉 Simple constipation"
+              "optionName": "🏁 Strict confidentiality"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797483626",
+      "messageTimestamp": "1797570027",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Acute peritonitis",
-    "explanation": "When the lining of the abdominal cavity gets inflamed from leaked gut contents, the muscles tighten up. [learn more](GNS213_U3_T14#GNS213_U3_T14_h4)"
+    "answerText": "Strict confidentiality",
+    "explanation": "Without an assurance of privacy, teenagers will hide vital health information and refuse to seek professional care. [learn more](BMP126_U2_T9#BMP126_U2_T9_h5)"
   }
 }
