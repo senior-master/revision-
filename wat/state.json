@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0012A4804649F0D1928"
+        "id": "3EB00B47D7BD8207431814"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "sQ1bmMlkT4BjTgJwYi8hfSANo7MP3aJOtfGp//twW8c="
+          "messageSecret": "XKaT8xbs8+hjySs/de6zsLTSTI4BJhVL0U7i4SzEYys="
         },
         "pollCreationMessageV3": {
-          "name": "*What is considered the cornerstone of successful adolescent reproductive health counseling?*",
+          "name": "*Which reference standard is widely used for plotting children's weight in community health?*",
           "options": [
             {
-              "optionName": "💰 Strict moral lecturing"
+              "optionName": "✍ Local market pricing indexes"
             },
             {
-              "optionName": "🤠 Immediate clinical examination"
+              "optionName": "🤑 National blood pressure charts"
             },
             {
-              "optionName": "🙏 Mandatory parental consent"
+              "optionName": "✌ WHO growth standards"
             },
             {
-              "optionName": "🏁 Strict confidentiality"
+              "optionName": "👊 Standard adult BMI curves"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797570027",
+      "messageTimestamp": "1797656429",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Strict confidentiality",
-    "explanation": "Without an assurance of privacy, teenagers will hide vital health information and refuse to seek professional care. [learn more](BMP126_U2_T9#BMP126_U2_T9_h5)"
+    "answerText": "WHO growth standards",
+    "explanation": "World Health Organization growth charts provide international benchmarks to assess child physical development accurately. [learn more](GNS225_U2_T8#GNS225_U2_T8_h6)"
   }
 }
