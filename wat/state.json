@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB00B47D7BD8207431814"
+        "id": "3EB04554D8E7A9807E0B44"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "XKaT8xbs8+hjySs/de6zsLTSTI4BJhVL0U7i4SzEYys="
+          "messageSecret": "W6vyrFzCFF9mzPnapiLH5aRdznNc5lu7vltDwJzDP7Q="
         },
         "pollCreationMessageV3": {
-          "name": "*Which reference standard is widely used for plotting children's weight in community health?*",
+          "name": "*Why must a blood pressure cuff be wiped down between different patients?*",
           "options": [
             {
-              "optionName": "✍ Local market pricing indexes"
+              "optionName": "✋ To stop the transfer of harmful bacteria from person to person"
             },
             {
-              "optionName": "🤑 National blood pressure charts"
+              "optionName": "🤘 To prevent the rubber tubing from becoming stiff and cracking"
             },
             {
-              "optionName": "✌ WHO growth standards"
+              "optionName": "💘 To keep the fabric looking clean and smelling fresh for visitors"
             },
             {
-              "optionName": "👊 Standard adult BMI curves"
+              "optionName": "🌍 To make sure the digital screen displays accurate blood pressure"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797656429",
+      "messageTimestamp": "1797742829",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "WHO growth standards",
-    "explanation": "World Health Organization growth charts provide international benchmarks to assess child physical development accurately. [learn more](GNS225_U2_T8#GNS225_U2_T8_h6)"
+    "answerText": "To stop the transfer of harmful bacteria from person to person",
+    "explanation": "Wiping shared equipment kills lingering germs, preventing cross-contamination across different patients in the ward. [learn more](BMP110_U4_T7#BMP110_U4_T7_h3)"
   }
 }
