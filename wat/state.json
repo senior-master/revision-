@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB04554D8E7A9807E0B44"
+        "id": "3EB0C4652BB836FB1B7CC4"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "W6vyrFzCFF9mzPnapiLH5aRdznNc5lu7vltDwJzDP7Q="
+          "messageSecret": "Jg9/c5PvjXohhFEYOEm7/qGmW4oSERf2wOUF6JuiMiI="
         },
         "pollCreationMessageV3": {
-          "name": "*Why must a blood pressure cuff be wiped down between different patients?*",
+          "name": "*What distinguishes outsourcing from privatization in the health sector?*",
           "options": [
             {
-              "optionName": "✋ To stop the transfer of harmful bacteria from person to person"
+              "optionName": "🤜 Privatization uses only external volunteer workers"
             },
             {
-              "optionName": "🤘 To prevent the rubber tubing from becoming stiff and cracking"
+              "optionName": "🥥 Outsourcing retains public ownership of the facility"
             },
             {
-              "optionName": "💘 To keep the fabric looking clean and smelling fresh for visitors"
+              "optionName": "👋 Outsourcing permanently transfers hospital assets"
             },
             {
-              "optionName": "🌍 To make sure the digital screen displays accurate blood pressure"
+              "optionName": "🙈 Privatization always improves daily nursing workflows"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797742829",
+      "messageTimestamp": "1797829229",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "To stop the transfer of harmful bacteria from person to person",
-    "explanation": "Wiping shared equipment kills lingering germs, preventing cross-contamination across different patients in the ward. [learn more](BMP110_U4_T7#BMP110_U4_T7_h3)"
+    "answerText": "Outsourcing retains public ownership of the facility",
+    "explanation": "Outsourcing delegates task execution while the government maintains ultimate ownership and accountability of the health facility. [learn more](GST322_U4_T5#GST322_U4_T5_h2)"
   }
 }
