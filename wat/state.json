@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0C4652BB836FB1B7CC4"
+        "id": "3EB0A63504CE4EA33910FC"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "Jg9/c5PvjXohhFEYOEm7/qGmW4oSERf2wOUF6JuiMiI="
+          "messageSecret": "HvN43Zn15Aw14rcfOQLMLP+L23e9jbmbI4qT7CSs2Zw="
         },
         "pollCreationMessageV3": {
-          "name": "*What distinguishes outsourcing from privatization in the health sector?*",
+          "name": "*What is the term for the oxygen debt the body repays after intense exercise?*",
           "options": [
             {
-              "optionName": "🤜 Privatization uses only external volunteer workers"
+              "optionName": "👉 Myometrial recovery perfusion index"
             },
             {
-              "optionName": "🥥 Outsourcing retains public ownership of the facility"
+              "optionName": "💝 Anaerobic threshold saturation level"
             },
             {
-              "optionName": "👋 Outsourcing permanently transfers hospital assets"
+              "optionName": "✌ Excess post-exercise oxygen consumption"
             },
             {
-              "optionName": "🙈 Privatization always improves daily nursing workflows"
+              "optionName": "🏆 Cardiorespiratory minute ventilation rate"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797829229",
+      "messageTimestamp": "1797915632",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Outsourcing retains public ownership of the facility",
-    "explanation": "Outsourcing delegates task execution while the government maintains ultimate ownership and accountability of the health facility. [learn more](GST322_U4_T5#GST322_U4_T5_h2)"
+    "answerText": "Excess post-exercise oxygen consumption",
+    "explanation": "EPOC is the term for the extra oxygen the body takes in after exertion to restore normal balance. [learn more](BMP111_U3_T6#BMP111_U3_T6_h5)"
   }
 }
