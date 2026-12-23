@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0A63504CE4EA33910FC"
+        "id": "3EB08F074E0DC1701B178F"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "HvN43Zn15Aw14rcfOQLMLP+L23e9jbmbI4qT7CSs2Zw="
+          "messageSecret": "xt1NEpABhdJ8BDotg/ta9WSENb2cdum25ynUPqdfmrQ="
         },
         "pollCreationMessageV3": {
-          "name": "*What is the term for the oxygen debt the body repays after intense exercise?*",
+          "name": "*A newborn delivered through thick meconium-stained amniotic fluid requires what initial action if vigorous?*",
           "options": [
             {
-              "optionName": "👉 Myometrial recovery perfusion index"
+              "optionName": "🏆 Immediate chest compressions"
             },
             {
-              "optionName": "💝 Anaerobic threshold saturation level"
+              "optionName": "🥈 Routine endotracheal suctioning"
             },
             {
-              "optionName": "✌ Excess post-exercise oxygen consumption"
+              "optionName": "🏆 Routine observation with the mother"
             },
             {
-              "optionName": "🏆 Cardiorespiratory minute ventilation rate"
+              "optionName": "👀 Emergency umbilical catheterization"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1797915632",
+      "messageTimestamp": "1798002033",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Excess post-exercise oxygen consumption",
-    "explanation": "EPOC is the term for the extra oxygen the body takes in after exertion to restore normal balance. [learn more](BMP111_U3_T6#BMP111_U3_T6_h5)"
+    "answerText": "Routine observation with the mother",
+    "explanation": "Vigorous infants with meconium staining do not need routine intubation and suctioning; they stay with the mother. [learn more](GNS226_U3_T010#GNS226_U3_T010_h2)"
   }
 }
