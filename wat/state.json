@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB08F074E0DC1701B178F"
+        "id": "3EB0F1316BE83137C1180F"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "xt1NEpABhdJ8BDotg/ta9WSENb2cdum25ynUPqdfmrQ="
+          "messageSecret": "0SN4kGS75oCyEr7DlPDG1YYh19LiJtrkrXLDJ3Bhw0k="
         },
         "pollCreationMessageV3": {
-          "name": "*A newborn delivered through thick meconium-stained amniotic fluid requires what initial action if vigorous?*",
+          "name": "*When should cold packs be applied to the breasts to help manage engorgement?*",
           "options": [
             {
-              "optionName": "🏆 Immediate chest compressions"
+              "optionName": "🤯 After breastfeeding to reduce swelling"
             },
             {
-              "optionName": "🥈 Routine endotracheal suctioning"
+              "optionName": "💴 Only when the milk fever is very high"
             },
             {
-              "optionName": "🏆 Routine observation with the mother"
+              "optionName": "🚀 Immediately before every single feeding"
             },
             {
-              "optionName": "👀 Emergency umbilical catheterization"
+              "optionName": "👺 For several hours while the baby sleeps"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798002033",
+      "messageTimestamp": "1798088431",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Routine observation with the mother",
-    "explanation": "Vigorous infants with meconium staining do not need routine intubation and suctioning; they stay with the mother. [learn more](GNS226_U3_T010#GNS226_U3_T010_h2)"
+    "answerText": "After breastfeeding to reduce swelling",
+    "explanation": "Cold applications help numb the pain and constrict blood vessels to reduce swelling, making them most effective after a feed. [learn more](BMP214_U3_T4#BMP214_U3_T4_h5)"
   }
 }
