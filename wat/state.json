@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0F1316BE83137C1180F"
+        "id": "3EB055F87D8BD9D4437ED9"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "0SN4kGS75oCyEr7DlPDG1YYh19LiJtrkrXLDJ3Bhw0k="
+          "messageSecret": "mjiNyJDwh6hLKn1v6pQbKaM78OEEHPszn0j7+KxK76Q="
         },
         "pollCreationMessageV3": {
-          "name": "*When should cold packs be applied to the breasts to help manage engorgement?*",
+          "name": "*Why do severe inflammation and tissue damage happen in onchocerciasis?*",
           "options": [
             {
-              "optionName": "🤯 After breastfeeding to reduce swelling"
+              "optionName": "🥰 Immune reaction to dying microfilariae"
             },
             {
-              "optionName": "💴 Only when the milk fever is very high"
+              "optionName": "😊 Complete blockage of major blood vessels"
             },
             {
-              "optionName": "🚀 Immediately before every single feeding"
+              "optionName": "🤠 Direct toxic waste from adult worms"
             },
             {
-              "optionName": "👺 For several hours while the baby sleeps"
+              "optionName": "🤚 Secondary bacterial wound infections"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798088431",
+      "messageTimestamp": "1798174844",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "After breastfeeding to reduce swelling",
-    "explanation": "Cold applications help numb the pain and constrict blood vessels to reduce swelling, making them most effective after a feed. [learn more](BMP214_U3_T4#BMP214_U3_T4_h5)"
+    "answerText": "Immune reaction to dying microfilariae",
+    "explanation": "The body mounts a strong immune response against the proteins released when the tiny microfilariae die in the skin and eyes. [learn more](GNS214_U1_T7#GNS214_U1_T7_h4)"
   }
 }
