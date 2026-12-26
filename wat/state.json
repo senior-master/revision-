@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB055F87D8BD9D4437ED9"
+        "id": "3EB098D79B641B8B7A27C3"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "mjiNyJDwh6hLKn1v6pQbKaM78OEEHPszn0j7+KxK76Q="
+          "messageSecret": "ocWQwSEFVIJTzP/+ycjHmo+meQr5l2ckTfw2hG9tivk="
         },
         "pollCreationMessageV3": {
-          "name": "*Why do severe inflammation and tissue damage happen in onchocerciasis?*",
+          "name": "*Why must the patient pass urine before collecting a stool sample?*",
           "options": [
             {
-              "optionName": "🥰 Immune reaction to dying microfilariae"
+              "optionName": "🏆 To ensure the bladder is completely empty for an ultrasound"
             },
             {
-              "optionName": "😊 Complete blockage of major blood vessels"
+              "optionName": "‍ To speed up the transit time of the bowel movement"
             },
             {
-              "optionName": "🤠 Direct toxic waste from adult worms"
+              "optionName": "🤐 To collect a midstream urine sample at the same time"
             },
             {
-              "optionName": "🤚 Secondary bacterial wound infections"
+              "optionName": "🎖 To prevent urine from contaminating the stool specimen"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798174844",
+      "messageTimestamp": "1798261234",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Immune reaction to dying microfilariae",
-    "explanation": "The body mounts a strong immune response against the proteins released when the tiny microfilariae die in the skin and eyes. [learn more](GNS214_U1_T7#GNS214_U1_T7_h4)"
+    "answerText": "To prevent urine from contaminating the stool specimen",
+    "explanation": "Urine mixes easily with feces during elimination and can contaminate the sample with bacteria and alter test results. [learn more](BMP110_U6_T7#BMP110_U6_T7_h2)"
   }
 }
