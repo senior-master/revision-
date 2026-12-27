@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB098D79B641B8B7A27C3"
+        "id": "3EB05D8133D7E83E8B38FA"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "ocWQwSEFVIJTzP/+ycjHmo+meQr5l2ckTfw2hG9tivk="
+          "messageSecret": "K8gtpsVmfsmAiJUerSPMvPhm+lIsI9NxvusKSL7pV98="
         },
         "pollCreationMessageV3": {
-          "name": "*Why must the patient pass urine before collecting a stool sample?*",
+          "name": "*A young pregnant woman with a history of Type III FGM is admitted in labor. What complication is she most at risk for during delivery?*",
           "options": [
             {
-              "optionName": "🏆 To ensure the bladder is completely empty for an ultrasound"
+              "optionName": "💪 Placental abruption from uterine overdistension"
             },
             {
-              "optionName": "‍ To speed up the transit time of the bowel movement"
+              "optionName": "🗽 Obstructed labor and severe perineal trauma"
             },
             {
-              "optionName": "🤐 To collect a midstream urine sample at the same time"
+              "optionName": "🎓 Sudden onset gestational hypertension"
             },
             {
-              "optionName": "🎖 To prevent urine from contaminating the stool specimen"
+              "optionName": "🥺 Rapid precipitous delivery within one hour"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798261234",
+      "messageTimestamp": "1798347629",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "To prevent urine from contaminating the stool specimen",
-    "explanation": "Urine mixes easily with feces during elimination and can contaminate the sample with bacteria and alter test results. [learn more](BMP110_U6_T7#BMP110_U6_T7_h2)"
+    "answerText": "Obstructed labor and severe perineal trauma",
+    "explanation": "The fibrous scar tissue and narrowed vaginal opening impede fetal descent, leading to prolonged and obstructed labor. [learn more](GNS225_U6_T1#GNS225_U6_T1_h4)"
   }
 }
