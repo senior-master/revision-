@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB05D8133D7E83E8B38FA"
+        "id": "3EB0E5EC400650EF22C695"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "K8gtpsVmfsmAiJUerSPMvPhm+lIsI9NxvusKSL7pV98="
+          "messageSecret": "X6rMxOuwOF3KcjpJTzQ9OfLH6l+5eo0AVLdy0EzFcEw="
         },
         "pollCreationMessageV3": {
-          "name": "*A young pregnant woman with a history of Type III FGM is admitted in labor. What complication is she most at risk for during delivery?*",
+          "name": "*Why can't a newborn baby's gut produce vitamin K right after birth?*",
           "options": [
             {
-              "optionName": "💪 Placental abruption from uterine overdistension"
+              "optionName": "🐕 The newborn gut is sterile and lacks normal bacterial flora"
             },
             {
-              "optionName": "🗽 Obstructed labor and severe perineal trauma"
+              "optionName": "✌ Gastric acid levels are too high in the first week of life"
             },
             {
-              "optionName": "🎓 Sudden onset gestational hypertension"
+              "optionName": "😊 Breast milk destroys vitamin K inside the baby's stomach"
             },
             {
-              "optionName": "🥺 Rapid precipitous delivery within one hour"
+              "optionName": "💯 The infant liver is too large to process fat-soluble vitamins"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798347629",
+      "messageTimestamp": "1798434032",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "Obstructed labor and severe perineal trauma",
-    "explanation": "The fibrous scar tissue and narrowed vaginal opening impede fetal descent, leading to prolonged and obstructed labor. [learn more](GNS225_U6_T1#GNS225_U6_T1_h4)"
+    "answerText": "The newborn gut is sterile and lacks normal bacterial flora",
+    "explanation": "Normal intestinal bacteria are needed to make vitamin K, but a newborn's gastrointestinal tract is completely sterile at birth. [learn more](BMP213_U4_T1#BMP213_U4_T1_h1)"
   }
 }
