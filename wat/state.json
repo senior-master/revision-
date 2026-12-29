@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0E5EC400650EF22C695"
+        "id": "3EB05B34E80F09C91C9DA6"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "X6rMxOuwOF3KcjpJTzQ9OfLH6l+5eo0AVLdy0EzFcEw="
+          "messageSecret": "ukp2+I1vntrCs9bBOO6CRuFi9gPy7PT9EhzEO+dLhXk="
         },
         "pollCreationMessageV3": {
-          "name": "*Why can't a newborn baby's gut produce vitamin K right after birth?*",
+          "name": "*A patient develops a new infection due to poorly cleaned surgical tools. This failure highlights a breakdown in which process?*",
           "options": [
             {
-              "optionName": "🐕 The newborn gut is sterile and lacks normal bacterial flora"
+              "optionName": "🤩 Decontamination"
             },
             {
-              "optionName": "✌ Gastric acid levels are too high in the first week of life"
+              "optionName": "🥳 Nutritional therapy"
             },
             {
-              "optionName": "😊 Breast milk destroys vitamin K inside the baby's stomach"
+              "optionName": "👎 Pharmacological dosing"
             },
             {
-              "optionName": "💯 The infant liver is too large to process fat-soluble vitamins"
+              "optionName": "‍ Patient triage"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798434032",
+      "messageTimestamp": "1798520430",
       "status": "PENDING",
       "participant": "2349014217821:9@s.whatsapp.net"
     },
-    "answerText": "The newborn gut is sterile and lacks normal bacterial flora",
-    "explanation": "Normal intestinal bacteria are needed to make vitamin K, but a newborn's gastrointestinal tract is completely sterile at birth. [learn more](BMP213_U4_T1#BMP213_U4_T1_h1)"
+    "answerText": "Decontamination",
+    "explanation": "Failing to properly process instruments allows microorganisms to transfer to patients, causing hospital-acquired infections. [learn more](GNS122_U2_T6#GNS122_U2_T6_h1)"
   }
 }
