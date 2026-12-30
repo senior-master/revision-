@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB05B34E80F09C91C9DA6"
+        "id": "3EB05D901E757C04E3BA47"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "ukp2+I1vntrCs9bBOO6CRuFi9gPy7PT9EhzEO+dLhXk="
+          "messageSecret": "PmbQLYBDmHOx2BZ+9RSoHHEQWf9+m3Q0xVSzND1NhHc="
         },
         "pollCreationMessageV3": {
-          "name": "*A patient develops a new infection due to poorly cleaned surgical tools. This failure highlights a breakdown in which process?*",
+          "name": "*What do Bitot's spots look like on the eye?*",
           "options": [
             {
-              "optionName": "🤩 Decontamination"
+              "optionName": "🤑 Foamy, triangular patches on the conjunctiva"
             },
             {
-              "optionName": "🥳 Nutritional therapy"
+              "optionName": "✊ Deep ulcers forming directly on the iris"
             },
             {
-              "optionName": "👎 Pharmacological dosing"
+              "optionName": "🙏 Tiny red bleeding spots under the eyelid"
             },
             {
-              "optionName": "‍ Patient triage"
+              "optionName": "😠 Cloudy white rings surrounding the cornea"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798520430",
+      "messageTimestamp": "1798610068",
       "status": "PENDING",
-      "participant": "2349014217821:9@s.whatsapp.net"
+      "participant": "2349014217821:10@s.whatsapp.net"
     },
-    "answerText": "Decontamination",
-    "explanation": "Failing to properly process instruments allows microorganisms to transfer to patients, causing hospital-acquired infections. [learn more](GNS122_U2_T6#GNS122_U2_T6_h1)"
+    "answerText": "Foamy, triangular patches on the conjunctiva",
+    "explanation": "Bitot's spots are dry, foamy keratin accumulations on the surface of the eye membrane associated with moderate to severe deficiency. [learn more](BMP118_U4_T6#BMP118_U4_T6_h3)"
   }
 }
