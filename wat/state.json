@@ -1,40 +1,40 @@
 {
-  "lastSubject": "nursing",
+  "lastSubject": "midwifery",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0AA847FAA4F6FBBC5B1"
+        "id": "3EB0E6970C042B38A05813"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "PbjVjPed4B5aQwk/5aia307/dODXd5er2re9SthxadM="
+          "messageSecret": "pKhx+wvISKjXc78HMIUoOUm8Qcv2CWijtt041N2Ingo="
         },
         "pollCreationMessageV3": {
-          "name": "*Which membranes enclose the normal intrapleural space in the human thorax?*",
+          "name": "*What specific action does aldosterone perform in the kidneys?*",
           "options": [
             {
-              "optionName": "😇 Meninges and dura mater"
+              "optionName": "🧨 It stimulates the direct reabsorption of red blood cells"
             },
             {
-              "optionName": "🌍 Visceral and parietal pleura"
+              "optionName": "🤘 It prompts the retention of sodium and the excretion of potassium"
             },
             {
-              "optionName": "🤜 Peritoneum and mesentery"
+              "optionName": "🧐 It destroys excess water molecules to lower blood pressure"
             },
             {
-              "optionName": "🧐 Endocardium and epicardium"
+              "optionName": "🧐 It blocks all movement of calcium across the renal tubules"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798693230",
+      "messageTimestamp": "1798779622",
       "status": "PENDING",
       "participant": "2349014217821:10@s.whatsapp.net"
     },
-    "answerText": "Visceral and parietal pleura",
-    "explanation": "The pleural cavity is formed between the visceral pleura covering the lungs and the parietal pleura lining the chest wall. [learn more](GNS125_U3_T12#GNS125_U3_T12_h2)"
+    "answerText": "It prompts the retention of sodium and the excretion of potassium",
+    "explanation": "Aldosterone signals the renal tubules to hold onto sodium while pushing excess potassium out into the urine. [learn more](BMP113_U2_T4#BMP113_U2_T4_h5)"
   }
 }
