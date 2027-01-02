@@ -1,40 +1,40 @@
 {
-  "lastSubject": "midwifery",
+  "lastSubject": "nursing",
   "pendingQuestion": {
     "messageObj": {
       "key": {
         "remoteJid": "120363428079687847@g.us",
         "fromMe": true,
-        "id": "3EB0E6970C042B38A05813"
+        "id": "3EB06E3FEDD4AEC6665BED"
       },
       "message": {
         "messageContextInfo": {
-          "messageSecret": "pKhx+wvISKjXc78HMIUoOUm8Qcv2CWijtt041N2Ingo="
+          "messageSecret": "11gc5ybCeA2rEo/R9D5yyz9EU1sbHPbh6angbqgWS3w="
         },
         "pollCreationMessageV3": {
-          "name": "*What specific action does aldosterone perform in the kidneys?*",
+          "name": "*Which vitamin deficiency causes Wernicke's encephalopathy in severe hyperemesis cases?*",
           "options": [
             {
-              "optionName": "🧨 It stimulates the direct reabsorption of red blood cells"
+              "optionName": "🥰 Thiamine"
             },
             {
-              "optionName": "🤘 It prompts the retention of sodium and the excretion of potassium"
+              "optionName": "👀 Cobalamin"
             },
             {
-              "optionName": "🧐 It destroys excess water molecules to lower blood pressure"
+              "optionName": "🗽 Ascorbic acid"
             },
             {
-              "optionName": "🧐 It blocks all movement of calcium across the renal tubules"
+              "optionName": "👏 Folic acid"
             }
           ],
           "selectableOptionsCount": 1
         }
       },
-      "messageTimestamp": "1798779622",
+      "messageTimestamp": "1798866026",
       "status": "PENDING",
       "participant": "2349014217821:10@s.whatsapp.net"
     },
-    "answerText": "It prompts the retention of sodium and the excretion of potassium",
-    "explanation": "Aldosterone signals the renal tubules to hold onto sodium while pushing excess potassium out into the urine. [learn more](BMP113_U2_T4#BMP113_U2_T4_h5)"
+    "answerText": "Thiamine",
+    "explanation": "Prolonged vomiting and lack of nutrition deplete vitamin B1, leading to serious neurological complications like Wernicke's encephalopathy. [learn more](GNS226_U2_T016#GNS226_U2_T016_h4)"
   }
 }
